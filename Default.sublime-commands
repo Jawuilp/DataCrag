@@ -1,0 +1,39 @@
+[
+    { "caption": "DataCrag: Open Explorer (SQLite Local)", "command": "datacrag_open_explorer" },
+    { "caption": "DataCrag: Close Explorer", "command": "datacrag_close_explorer" },
+    { "caption": "DataCrag: Connect Local SQLite File...", "command": "datacrag_connect_sqlite" },
+    { "caption": "DataCrag: List SQLite Tables", "command": "datacrag_list_tables" },
+    { "caption": "DataCrag: Run SQL Query (SQLite Local)", "command": "datacrag_run_query" },
+    { "caption": "DataCrag: Inspect Row (Vertical Record View)", "command": "datacrag_record_view" },
+
+    { "caption": "DataCrag: Format SQL", "command": "datacrag_format_sql" },
+    { "caption": "DataCrag: Minify SQL", "command": "datacrag_minify_sql" },
+
+    { "caption": "DataCrag: Format JSON / JSONC / JSONL", "command": "datacrag_format_json" },
+    { "caption": "DataCrag: Format JSON & Sort Keys", "command": "datacrag_format_json", "args": { "sort_keys": true } },
+    { "caption": "DataCrag: Minify JSON / JSONL", "command": "datacrag_minify_json" },
+    { "caption": "DataCrag: Validate JSON / JSONC / JSONL", "command": "datacrag_validate_json" },
+
+    { "caption": "DataCrag: CSV Align Columns", "command": "datacrag_csv_align" },
+    { "caption": "DataCrag: CSV Shrink Columns", "command": "datacrag_csv_shrink" },
+    { "caption": "DataCrag: CSV Sort by Column...", "command": "datacrag_csv_sort" },
+    { "caption": "DataCrag: Convert CSV -> JSON", "command": "datacrag_csv_to_json" },
+    { "caption": "DataCrag: Convert JSON -> CSV", "command": "datacrag_json_to_csv" },
+    {
+        "caption": "Preferences: DataCrag Settings",
+        "command": "edit_settings",
+        "args": {
+            "base_file": "${packages}/DataCrag/DataCrag.sublime-settings",
+            "default": "{\n\t$0\n}\n"
+        }
+    },
+    {
+        "caption": "Preferences: DataCrag Key Bindings",
+        "command": "edit_settings",
+        "args": {
+            "base_file": "${packages}/DataCrag/Default.sublime-keymap",
+            "user_file": "${packages}/User/Default (${platform}).sublime-keymap",
+            "default": "[\n\t$0\n]\n"
+        }
+    }
+]

@@ -1,0 +1,16 @@
+[
+    // Suggested editor shortcuts (copy to your User keymap via "Preferences: DataCrag Key Bindings"):
+    // { "keys": ["f5"], "command": "datacrag_run_query",
+    //   "context": [{ "key": "selector", "operator": "equal", "operand": "source.sql", "match_all": true }] },
+    // { "keys": ["ctrl+alt+enter"], "command": "datacrag_run_query",
+    //   "context": [{ "key": "selector", "operator": "equal", "operand": "source.sql", "match_all": true }] },
+    // { "keys": ["alt+enter"], "command": "datacrag_record_view",
+    //   "context": [{ "key": "datacrag_data_file" }] },
+
+    // Internal navigation inside the read-only DataCrag results panel.
+    { "keys": ["enter"], "command": "datacrag_record_view", "context": [{ "key": "datacrag_results" }] },
+    { "keys": ["i"], "command": "datacrag_record_view", "context": [{ "key": "datacrag_results" }] },
+    { "keys": ["n"], "command": "datacrag_results_action", "args": { "action": "next" }, "context": [{ "key": "datacrag_results" }] },
+    { "keys": ["p"], "command": "datacrag_results_action", "args": { "action": "prev" }, "context": [{ "key": "datacrag_results" }] },
+    { "keys": ["r"], "command": "datacrag_results_action", "args": { "action": "rerun" }, "context": [{ "key": "datacrag_results" }] }
+]

@@ -1,0 +1,23 @@
+{
+    // Rows shown per page in the results panel.
+    "page_size": 200,
+
+    // Maximum rows fetched per query.
+    "max_rows": 10000,
+
+    // Cells wider than this are truncated with "…" in the grid (full value in Record View).
+    "max_column_width": 40,
+
+    // Center the results table in the panel when it is narrower than the viewport.
+    "results_center": false,
+
+    // Left padding (characters) and extra vertical line padding.
+    "results_left_pad": 4,
+    "results_line_padding": 2,
+
+    // Width of the left Explorer sidebar (fraction of the window width).
+    "explorer_width": 0.24,
+
+    // Log query timings and errors to console and Packages/User/datacrag.log.
+    "debug_log": false
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "caption": "DataCrag",
+        "children": [
+            { "caption": "Run SQL Query (SQLite Local)", "command": "datacrag_run_query", "args": { "from_context": true } },
+            { "caption": "Format SQL", "command": "datacrag_format_sql", "args": { "from_context": true } },
+            { "caption": "Minify SQL", "command": "datacrag_minify_sql", "args": { "from_context": true } },
+            { "caption": "Inspect Row (Record View)", "command": "datacrag_record_view", "args": { "from_context": true } },
+            { "caption": "Copy Cell Value", "command": "datacrag_copy_cell", "args": { "from_context": true } },
+            { "caption": "Copy Row as JSON", "command": "datacrag_copy_row_json", "args": { "from_context": true } },
+            { "caption": "Format JSON / JSONC / JSONL", "command": "datacrag_format_json", "args": { "from_context": true } },
+            { "caption": "Format JSON & Sort Keys", "command": "datacrag_format_json", "args": { "sort_keys": true, "from_context": true } },
+            { "caption": "Minify JSON / JSONL", "command": "datacrag_minify_json", "args": { "from_context": true } },
+            { "caption": "Validate JSON / JSONC / JSONL", "command": "datacrag_validate_json", "args": { "from_context": true } },
+            { "caption": "CSV Align Columns", "command": "datacrag_csv_align", "args": { "from_context": true } },
+            { "caption": "CSV Shrink Columns", "command": "datacrag_csv_shrink", "args": { "from_context": true } },
+            { "caption": "CSV Sort by Column...", "command": "datacrag_csv_sort", "args": { "from_context": true } },
+            { "caption": "Convert CSV -> JSON", "command": "datacrag_csv_to_json", "args": { "from_context": true } },
+            { "caption": "Convert JSON -> CSV", "command": "datacrag_json_to_csv", "args": { "from_context": true } },
+            { "caption": "Open Explorer (SQLite Local)", "command": "datacrag_open_explorer", "args": { "from_context": true } }
+        ]
+    }
+]

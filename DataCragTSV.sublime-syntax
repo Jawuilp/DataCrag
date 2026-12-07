@@ -1,0 +1,83 @@
+%YAML 1.2
+---
+name: DataCrag TSV
+file_extensions:
+  - tsv
+scope: text.tsv.datacrag
+
+contexts:
+  main:
+    - match: ''
+      set: col0
+
+  col0:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col1
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: entity.name.tag.csv.col0
+
+  col1:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col2
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: string.unquoted.csv.col1
+
+  col2:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col3
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: entity.name.function.csv.col2
+
+  col3:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col4
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: constant.numeric.csv.col3
+
+  col4:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col5
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: keyword.control.csv.col4
+
+  col5:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col6
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: support.type.csv.col5
+
+  col6:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col7
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: variable.parameter.csv.col6
+
+  col7:
+    - match: '\t'
+      scope: punctuation.separator.tsv
+      set: col0
+    - match: '\n'
+      set: col0
+    - match: '[^\t\n]+'
+      scope: constant.language.csv.col7
